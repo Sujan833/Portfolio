@@ -14,7 +14,7 @@ const portfolioData = {
   stats: [
     { label: "Problems Solved", value: "600+", icon: "code-2", sub: "LeetCode, CodeChef, GFG, HackerRank" },
     { label: "Active Practice", value: "100+ Days", icon: "calendar", sub: "Algorithmic Problem Solving" },
-    { label: "B.Tech CGPA", value: "8.1", icon: "graduation-cap", sub: "Vignan's Lara Institute" },
+    { label: "B.Tech CGPA", value: "8.19", icon: "graduation-cap", sub: "Vignan's Lara Institute of Technology and Science" },
     { label: "Class XII Score", value: "91.2%", icon: "percent", sub: "NRI Junior College" },
     { label: "Class X CGPA", value: "10.0", icon: "award", sub: "Viveka High School" }
   ],
@@ -44,7 +44,7 @@ const portfolioData = {
         "Built a Multimodal Self-Healing RAG assistant using OCR, FAISS, BM25, and reranking for grounded retrieval from legal, compliance, and scanned documents.",
         "Designed secure document processing workflows with grounded answer generation, metadata filtering, and semantic search to support regulatory compliance, security policy analysis."
       ],
-      tags: ["Python", "Multimodal RAG", "FAISS", "BM25", "OCR", "Reranking", "Semantic Search"]
+      tags: ["Python", "Multimodal RAG", "Deep Learning", "Machine Learning", "FAISS", "BM25", "OCR", "Reranking", "Semantic Search"]
     },
     {
       role: "Generative AI Engineer Intern",
