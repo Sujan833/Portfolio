@@ -221,9 +221,13 @@ function renderInternships() {
     <div class="glass-card timeline-card">
       <div class="timeline-header">
         <div>
-          <h3 class="timeline-role">${item.role}</h3>
+          <div class="timeline-title-row">
+            <h3 class="timeline-role">${item.role}</h3>
+            ${item.badge ? `<span class="tag-badge timeline-role-badge">${item.badge}</span>` : ''}
+          </div>
           <div class="timeline-company-row">
             <span class="timeline-company">${item.company}</span>
+            ${item.location ? `<span class="timeline-location">• ${item.location}</span>` : ''}
           </div>
         </div>
         <span class="timeline-period">${item.period}</span>
@@ -243,23 +247,25 @@ function renderExperience() {
   if (!container) return;
 
   container.innerHTML = portfolioData.experience.map(item => `
-    <div class="glass-card timeline-card">
-      <div class="timeline-header">
-        <div>
-          <h3 class="timeline-role">${item.role}</h3>
-          <div class="timeline-company-row">
-            <span class="timeline-company">${item.company}</span>
-            <span class="tag-badge timeline-type-badge">${item.type}</span>
-          </div>
-        </div>
-        <span class="timeline-period">${item.period}</span>
+    <div class="glass-card experience-card">
+      <div class="experience-card-top">
+        <span class="tag-badge experience-type-badge">🌐 ${item.type}</span>
+        <span class="experience-period">${item.period}</span>
       </div>
-      <ul class="timeline-list">
+      <h3 class="experience-role">${item.role}</h3>
+      <div class="experience-company">${item.company}</div>
+      <ul class="timeline-list experience-highlights">
         ${item.highlights.map(h => `<li>${h}</li>`).join('')}
       </ul>
     </div>
   `).join('');
 }
+
+const PROJECT_CATEGORY_LABELS = {
+  genai: 'GenAI & RAG',
+  security: 'AI & Security',
+  fullstack: 'Full-Stack'
+};
 
 function renderProjects(filter = 'all') {
   const container = document.getElementById('projects-grid');
@@ -270,12 +276,13 @@ function renderProjects(filter = 'all') {
     : portfolioData.projects.filter(p => p.category === filter);
 
   container.innerHTML = filtered.map(p => `
-    <div class="glass-card project-card">
+    <div class="glass-card project-card project-card--${p.category}">
       <div>
-        <div class="project-header-row">
-          <h3 class="project-title">${p.title}</h3>
-          ${p.featured ? `<span class="tag-badge project-featured-badge">Featured</span>` : ''}
+        <div class="project-meta-row">
+          <span class="project-cat-pill project-cat-pill--${p.category}">${PROJECT_CATEGORY_LABELS[p.category] || 'Project'}</span>
+          ${p.featured ? `<span class="tag-badge project-featured-badge">★ Featured</span>` : ''}
         </div>
+        <h3 class="project-title">${p.title}</h3>
         <div class="project-subtitle">${p.subtitle}</div>
         <div class="project-desc">${p.description}</div>
         <div class="project-metrics">⚡ ${p.metrics}</div>
@@ -302,6 +309,14 @@ function renderProjects(filter = 'all') {
   if (window.lucide) lucide.createIcons();
 }
 
+const SKILL_DOMAIN_LABELS = {
+  languages: 'Language',
+  ai: 'GenAI & LLMs',
+  web: 'Web & APIs',
+  security: 'Security',
+  cs: 'Core CS'
+};
+
 function renderSkills() {
   const container = document.getElementById('skills-grid');
   if (!container) return;
@@ -309,7 +324,10 @@ function renderSkills() {
   container.innerHTML = portfolioData.skills.map(s => `
     <div class="glass-card skill-card">
       <div class="skill-info">
-        <span class="skill-name">${s.name}</span>
+        <div>
+          <span class="skill-domain">${SKILL_DOMAIN_LABELS[s.category] || 'Skill'}</span>
+          <div class="skill-name">${s.name}</div>
+        </div>
         <span class="skill-perc">${s.level}%</span>
       </div>
       <div class="progress-bar-bg">
@@ -348,9 +366,13 @@ function renderEducation() {
   container.innerHTML = portfolioData.education.map(e => `
     <div class="glass-card edu-card">
       <div class="edu-header">
-        <div>
-          <h3 class="edu-institution">${e.institution}</h3>
-          <div class="edu-degree">${e.degree}</div>
+        <div class="edu-left">
+          <div class="edu-emblem" aria-hidden="true">🎓</div>
+          <div>
+            <h3 class="edu-institution">${e.institution}</h3>
+            <div class="edu-degree">${e.degree}</div>
+            ${e.location ? `<div class="edu-location">📍 ${e.location}</div>` : ''}
+          </div>
         </div>
         <div class="edu-meta">
           <span class="tag-badge edu-score-badge">${e.score}</span>
