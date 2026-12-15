@@ -6,9 +6,9 @@ const portfolioData = {
     phone: "+91-8121223075",
     location: "Vadlamudi, India",
     github: "https://github.com/Sujan833",
-    linkedin: "https://linkedin.com/",
+    linkedin: "https://www.linkedin.com/in/akula-sujan-7008b7320/",
     codolio: "https://codolio.com/profile/iaVcueXaR",
-    summary: "Engineer with hands-on experience building full-stack, GenAI, LLM Fine-Tuning (QLoRA), RAG, AI-agent, and cybersecurity applications using Python, PyTorch, Hugging Face, FastAPI, MCP, LangChain, and MERN."
+    summary: "Engineer with hands-on experience building full-stack, GenAI, LLM Fine-Tuning (QLoRA), RAG, AI-agent, and cybersecurity applications using Python, PyTorch, Hugging Face, FastAPI, Flask, MCP, LangChain, Firebase, PostgreSQL, and MERN."
   },
   
   stats: [
@@ -41,7 +41,7 @@ const portfolioData = {
       location: "Hyderabad, India",
       badge: "AI & RAG",
       highlights: [
-        "Built a Multimodal Self-Healing RAG assistant using OCR, FAISS, BM25, and reranking for grounded retrieval from legal, compliance, and scanned documents.",
+        "Built a Multimodal Self-Healing RAG assistant using OCR, FAISS, BM25, and reranking for grounded retrieval from legal, compliance, and scanned documents, with hybrid search and auto query rewriting.",
         "Designed secure document processing workflows with grounded answer generation, metadata filtering, and semantic search to support regulatory compliance, security policy analysis."
       ],
       tags: ["Python", "Multimodal RAG", "Deep Learning", "Machine Learning", "FAISS", "BM25", "OCR", "Reranking", "Semantic Search"]
@@ -128,8 +128,24 @@ const portfolioData = {
         "Architected an NLP-based AI SOC Analyst using FastAPI and FastMCP to orchestrate 6 security intelligence tools (AbuseIPDB, VirusTotal, NVD) for automated threat analysis.",
         "Built an LLM orchestration engine to collect JSON evidence and generate automated SOC incident reports."
       ],
-      githubUrl: "https://github.com/Sujan833",
+      githubUrl: "https://github.com/Sujan833/NLP-Driven-Cyber-Threat-Intelligence-Agent",
       liveUrl: "https://nlp-driven-cyber-threat-intelligence.onrender.com/"
+    },
+    {
+      id: "fullstack-builder",
+      title: "NOVAFORGE: Automated Full-Stack Application Builder",
+      subtitle: "Python | Flask | Gemini Flash | Firebase Auth | PostgreSQL (Neon) | Render | GitHub API",
+      category: "genai",
+      featured: true,
+      tech: ["Python", "Flask", "Gemini Flash", "Firebase Auth", "PostgreSQL (Neon)", "Render", "GitHub API"],
+      metrics: "9-Stage Agentic Pipeline • Self-Review • Per-User PostgreSQL • 1-Click Deploy",
+      description: "Built NOVAFORGE: an Agentic AI App Generator that turns natural-language requirements into frontend, backend, database, and APIs through a 9-stage agentic pipeline with self-review, Firebase GitHub/Google sign-in, per-user PostgreSQL, and one-click GitHub push and Render deploy.",
+      highlights: [
+        "Built NOVAFORGE: an Agentic AI App Generator that turns natural-language requirements into frontend, backend, database and APIs through a 9-stage agentic pipeline with self-review.",
+        "Added Firebase GitHub/Google sign-in, per-user PostgreSQL (Neon), and one-click GitHub push and Render deploy."
+      ],
+      githubUrl: "https://github.com/Sujan833/NOVAFORGE-AI",
+      liveUrl: "https://novaforge-dqa3.onrender.com/"
     },
     {
       id: "personal-rag-bot",
@@ -148,35 +164,19 @@ const portfolioData = {
       liveUrl: null
     },
     {
-      id: "fullstack-builder",
-      title: "Automated Full-Stack Application Builder",
-      subtitle: "FastAPI | Gemini APIs | LangChain | Render | GitHub",
-      category: "genai",
-      featured: true,
-      tech: ["FastAPI", "Gemini APIs", "LangChain", "Render", "GitHub"],
-      metrics: "70% Development Effort Reduction • Natural Language Prompts",
-      description: "Built an AI-powered full-stack website builder that generates frontend, backend, database, and API integrations from natural language requirements, reducing development effort by 70% through automation.",
-      highlights: [
-        "Built an AI-powered full-stack website builder that generates frontend, backend, database, and API integrations from natural language requirements, reducing development effort by 70% through automation.",
-        "Designed for dynamic feature updates and automated deployment in full-stack applications."
-      ],
-      githubUrl: "https://github.com/Sujan833",
-      liveUrl: null
-    },
-    {
       id: "multimodal-rag",
       title: "Multimodal Self-Healing RAG Assistant",
       subtitle: "IIT Hyderabad | OCR, FAISS, BM25 & Reranking",
       category: "genai",
       featured: true,
-      tech: ["Python", "FAISS", "BM25", "OCR", "Reranking", "Semantic Search"],
-      metrics: "Grounded Retrieval • Scanned PDF OCR • Legal & Compliance",
-      description: "Built a Multimodal Self-Healing RAG assistant using OCR, FAISS, BM25, and reranking for grounded retrieval from legal, compliance, and scanned documents.",
+      tech: ["Python", "FAISS", "BM25", "OCR", "Reranking", "Hybrid Search"],
+      metrics: "Hybrid Search • Auto Query Rewriting • Scanned PDF OCR",
+      description: "Built a Multimodal Self-Healing RAG assistant using OCR, FAISS, BM25, and reranking for grounded retrieval from legal, compliance, and scanned documents, with hybrid search and auto query rewriting.",
       highlights: [
-        "Built a Multimodal Self-Healing RAG assistant using OCR, FAISS, BM25, and reranking for grounded retrieval from legal, compliance, and scanned documents.",
+        "Built a Multimodal Self-Healing RAG assistant using OCR, FAISS, BM25, and reranking for grounded retrieval from legal, compliance, and scanned documents, with hybrid search and auto query rewriting.",
         "Designed secure document processing workflows with grounded answer generation, metadata filtering, and semantic search to support regulatory compliance, security policy analysis."
       ],
-      githubUrl: "https://github.com/Sujan833",
+      githubUrl: "https://github.com/Sujan833/RAG",
       liveUrl: null
     },
     {
@@ -207,7 +207,7 @@ const portfolioData = {
       highlights: [
         "Engineered full-stack MERN applications including a recipe-sharing platform (FOODIEE) and a financial Expense Tracker, optimizing state management and database query efficiency."
       ],
-      githubUrl: "https://github.com/Sujan833",
+      githubUrl: "https://github.com/Sujan833/FOODIEE",
       liveUrl: "https://foodiee-rvkf.onrender.com/"
     },
     {
@@ -222,7 +222,7 @@ const portfolioData = {
       highlights: [
         "Engineered full-stack MERN applications including a recipe-sharing platform (FOODIEE) and a financial Expense Tracker, optimizing state management and database query efficiency."
       ],
-      githubUrl: "https://github.com/Sujan833",
+      githubUrl: "https://github.com/Sujan833/Expense-Tracker2",
       liveUrl: null
     }
   ],
@@ -231,7 +231,7 @@ const portfolioData = {
     languages: "Python, Java, JavaScript, SQL, HTML/CSS.",
     areasOfInterest: "Generative AI, LLMs, AI Agents, AI Security & Cybersecurity, Full-Stack Development.",
     relevantCoursework: "DBMS, Operating Systems & Security, Data Structures & Algorithms, OOP.",
-    toolsAndPlatforms: "Model Context Protocol (MCP), FastMCP, QLoRA, PEFT, BitsAndBytes, RAG, LangChain, FastAPI, MongoDB, GitHub."
+    toolsAndPlatforms: "Model Context Protocol (MCP), FastMCP, QLoRA, PEFT, BitsAndBytes, RAG, LangChain, FastAPI, Flask, Firebase, PostgreSQL, MongoDB, GitHub."
   },
 
   skills: [
@@ -242,12 +242,16 @@ const portfolioData = {
     { name: "HTML/CSS", category: "languages", level: 95, icon: "layout" },
     
     { name: "Generative AI & LLMs", category: "ai", level: 96, icon: "sparkles" },
+    { name: "Agentic Pipelines & Gemini Flash", category: "ai", level: 93, icon: "bot" },
     { name: "LLM Fine-Tuning (QLoRA & PEFT)", category: "ai", level: 94, icon: "cpu" },
     { name: "AI Agents (MCP / FastMCP)", category: "ai", level: 94, icon: "bot" },
-    { name: "RAG & Vector Search", category: "ai", level: 92, icon: "cpu" },
+    { name: "Hybrid RAG & Vector Search", category: "ai", level: 92, icon: "cpu" },
     { name: "LangChain", category: "ai", level: 90, icon: "link" },
     { name: "FastAPI", category: "web", level: 94, icon: "zap" },
+    { name: "Flask & GitHub API", category: "web", level: 92, icon: "zap" },
 
+    { name: "PostgreSQL (Neon)", category: "web", level: 89, icon: "database" },
+    { name: "Firebase Auth & OAuth", category: "security", level: 88, icon: "shield" },
     { name: "MERN Stack (MongoDB, React, Node)", category: "web", level: 90, icon: "atom" },
     { name: "AI Security & Cybersecurity", category: "security", level: 90, icon: "shield" },
     { name: "DBMS & Operating Systems", category: "cs", level: 88, icon: "layers" },
