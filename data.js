@@ -95,6 +95,22 @@ const portfolioData = {
 
   projects: [
     {
+      id: "fullstack-builder",
+      title: "NOVAFORGE: Automated Full-Stack Application Builder",
+      subtitle: "Python | Flask | Gemini Flash | Firebase Auth | PostgreSQL (Neon) | Render | GitHub API",
+      category: "genai",
+      featured: true,
+      tech: ["Python", "Flask", "Gemini Flash", "Firebase Auth", "PostgreSQL (Neon)", "Render", "GitHub API"],
+      metrics: "9-Stage Agentic Pipeline • Self-Review • Per-User PostgreSQL • 1-Click Deploy",
+      description: "Built NOVAFORGE: an Agentic AI App Generator that turns natural-language requirements into frontend, backend, database, and APIs through a 9-stage agentic pipeline with self-review, Firebase GitHub/Google sign-in, per-user PostgreSQL, and one-click GitHub push and Render deploy.",
+      highlights: [
+        "Built NOVAFORGE: an Agentic AI App Generator that turns natural-language requirements into frontend, backend, database and APIs through a 9-stage agentic pipeline with self-review.",
+        "Added Firebase GitHub/Google sign-in, per-user PostgreSQL (Neon), and one-click GitHub push and Render deploy."
+      ],
+      githubUrl: "https://github.com/Sujan833/NOVAFORGE-AI",
+      liveUrl: "https://novaforge-dqa3.onrender.com/"
+    },
+    {
       id: "universal-qlora",
       title: "Universal QLoRA Fine-Tuner for LLMs",
       subtitle: "PyTorch | Unsloth | Hugging Face PEFT | BitsAndBytes | TRL",
@@ -130,22 +146,6 @@ const portfolioData = {
       ],
       githubUrl: "https://github.com/Sujan833/NLP-Driven-Cyber-Threat-Intelligence-Agent",
       liveUrl: "https://nlp-driven-cyber-threat-intelligence.onrender.com/"
-    },
-    {
-      id: "fullstack-builder",
-      title: "NOVAFORGE: Automated Full-Stack Application Builder",
-      subtitle: "Python | Flask | Gemini Flash | Firebase Auth | PostgreSQL (Neon) | Render | GitHub API",
-      category: "genai",
-      featured: true,
-      tech: ["Python", "Flask", "Gemini Flash", "Firebase Auth", "PostgreSQL (Neon)", "Render", "GitHub API"],
-      metrics: "9-Stage Agentic Pipeline • Self-Review • Per-User PostgreSQL • 1-Click Deploy",
-      description: "Built NOVAFORGE: an Agentic AI App Generator that turns natural-language requirements into frontend, backend, database, and APIs through a 9-stage agentic pipeline with self-review, Firebase GitHub/Google sign-in, per-user PostgreSQL, and one-click GitHub push and Render deploy.",
-      highlights: [
-        "Built NOVAFORGE: an Agentic AI App Generator that turns natural-language requirements into frontend, backend, database and APIs through a 9-stage agentic pipeline with self-review.",
-        "Added Firebase GitHub/Google sign-in, per-user PostgreSQL (Neon), and one-click GitHub push and Render deploy."
-      ],
-      githubUrl: "https://github.com/Sujan833/NOVAFORGE-AI",
-      liveUrl: "https://novaforge-dqa3.onrender.com/"
     },
     {
       id: "personal-rag-bot",

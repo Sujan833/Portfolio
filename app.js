@@ -432,19 +432,19 @@ window.openResumeModal = function() {
 
   const isMobileDevice = window.innerWidth <= 768 || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
   const isHttpsHosted = window.location.protocol === 'https:';
-  const absolutePdfUrl = new URL('Akula_Sujan_Resume.pdf', window.location.href).href;
+  const absolutePdfUrl = new URL('Akula_Sujan_Resume.pdf?v=20261215', window.location.href).href;
   const viewerSrc = (isMobileDevice && isHttpsHosted)
     ? `https://docs.google.com/gview?embedded=true&url=${encodeURIComponent(absolutePdfUrl)}`
-    : 'Akula_Sujan_Resume.pdf';
+    : 'Akula_Sujan_Resume.pdf?v=20261215';
 
   body.innerHTML = `
     <div class="modal-header-bar">
       <h2 class="modal-title">📄 Akula Sujan - Resume (PDF)</h2>
       <div class="modal-actions-row">
-        <a href="Akula_Sujan_Resume.pdf" target="_blank" download="Akula_Sujan_Resume.pdf" class="btn btn-primary">
+        <a href="Akula_Sujan_Resume.pdf?v=20261215" target="_blank" download="Akula_Sujan_Resume.pdf" class="btn btn-primary">
           <i data-lucide="download" style="width:15px; height:15px;"></i> Download PDF
         </a>
-        <a href="Akula_Sujan_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+        <a href="Akula_Sujan_Resume.pdf?v=20261215" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
           <i data-lucide="external-link" style="width:15px; height:15px;"></i> Open Full Screen
         </a>
       </div>
